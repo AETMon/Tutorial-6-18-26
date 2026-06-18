@@ -3,6 +3,7 @@
 void setup() {
     Serial.begin(115200);
     Serial.println("It's me, Erin!");
+    Serial.println("SPIDERMANNNNNNNNN");
 }
 
 void loop() {
